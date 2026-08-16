@@ -1,0 +1,17 @@
+{
+  "number": 159,
+  "name": "crop-irrigation-explorer",
+  "title": "Crop Irrigation Explorer",
+  "niche": "field irrigation scheduling from soil readings",
+  "target_user": "farmers and extension workers",
+  "primary_skill": "Python time series",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for field irrigation scheduling from soil readings.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain crop-irrigation addresses field irrigation scheduling from soil readings; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 16,
+  "workflow_index": 9
+}
